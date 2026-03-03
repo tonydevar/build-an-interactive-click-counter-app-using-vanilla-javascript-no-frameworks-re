@@ -1,0 +1,2 @@
+# build-an-interactive-click-counter-app-using-vanilla-javascript-no-frameworks-re
+Antigravity project: Build an interactive click counter app using vanilla JavaScript (no frameworks). Requirements: increment and decrement buttons, a reset button, a visual counter display that changes color based on the value (green for positive, red for negative, gray for zero), and a history log showing the last 10 actions with timestamps. Sing
